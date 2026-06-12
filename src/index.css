@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@keyframes shake-horizontal {
+  0%, 100% { transform: translate(0, 0); }
+  15%, 45%, 75% { transform: translate(-6px, 0); }
+  30%, 60%, 90% { transform: translate(6px, 0); }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@utility animate-shake-horizontal {
+  animation: shake-horizontal 0.35s ease-in-out;
+}
+
+@utility animate-spin-slow {
+  animation: spin-slow 15s linear infinite;
+}
+
+@utility animate-fade-in {
+  animation: fade-in 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
